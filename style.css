@@ -39,3 +39,6 @@ li{margin:.25em 0}
  .shots{grid-template-columns:1fr;max-width:300px;margin:0 auto}
  nav a{margin-left:0;margin-right:16px}
 }
+.pods{display:grid;gap:12px}
+.pod h3 a{text-decoration:none}
+.pod h3 a:hover{text-decoration:underline}
